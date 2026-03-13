@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لعبة الطائرة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game">
+    <div id="hud">
+      <div class="hud-item">النتيجة: <span id="score">0</span></div>
+      <div class="hud-item">أفضل نتيجة: <span id="highScore">0</span></div>
+      <div class="hud-item">وقود: <span id="fuel">100</span>%</div>
+      <div class="hud-item">وقت: <span id="timer">0</span>s</div>
+      <div class="hud-item">نقود: <span id="money">0</span></div>
+    </div>
+
+    <div id="startScreen" class="overlay">
+      <h1>لعبة الطائرة</h1>
+      <p>تحكم بالطائرة بالماوس أو اللمس. اجمع النقود والوقود وتجنب الصواريخ.</p>
+      <button id="startBtn">ابدأ اللعب</button>
+    </div>
+
+    <div id="gameOver" class="overlay hidden">
+      <h1>انتهت اللعبة</h1>
+      <p>النتيجة: <span id="finalScore">0</span></p>
+      <p>أفضل نتيجة: <span id="finalHighScore">0</span></p>
+      <button id="restartBtn">إعادة اللعب</button>
+    </div>
+
+    <div id="shop" class="shop">
+      <h2>المتجر</h2>
+      <div class="shop-grid" id="shopGrid"></div>
+      <div class="shop-footer">
+        <span id="shopMoney"></span>
+      </div>
+    </div>
+
+    <div id="scene"></div>
+    <div id="plane" class="plane"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
